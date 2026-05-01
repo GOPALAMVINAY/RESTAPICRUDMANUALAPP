@@ -1,0 +1,6 @@
+@RESTAPICRUDMANUALAPP_HostAddress = http://localhost:5097
+
+GET {{RESTAPICRUDMANUALAPP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
